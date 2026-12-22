@@ -1,0 +1,6 @@
+{
+  "name": "StyleAI — Personal Wardrobe Atelier",
+  "description": "AI-powered personal digital wardrobe, virtual try-on studio, outfit generator, calendar planner, and fashion stylist.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

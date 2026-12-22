@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-oxblood: #410711;
+  --color-oxblood-light: #5c101d;
+  --color-oxblood-dark: #2a040a;
+  --color-oxblood-mist: #f3ecee;
+  --color-alabaster: #f7f4f3;
+  --color-porcelain: #fcfbfb;
+  --color-ink: #1e1617;
+  --color-ink-muted: #655558;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #f7f4f3;
+    color: #1e1617;
+    font-family: var(--font-sans);
+    min-height: 100%;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.atelier-canvas {
+  background-color: #f7f4f3;
+  background-image:
+    radial-gradient(at 8% 12%, rgba(65, 7, 17, 0.08) 0px, transparent 44%),
+    radial-gradient(at 92% 6%, rgba(110, 22, 38, 0.06) 0px, transparent 42%),
+    radial-gradient(at 84% 88%, rgba(65, 7, 17, 0.05) 0px, transparent 48%),
+    radial-gradient(at 15% 84%, rgba(145, 118, 120, 0.08) 0px, transparent 40%);
+}
+
+.glass-card {
+  background: rgba(255, 252, 252, 0.68);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(65, 7, 17, 0.1);
+  box-shadow: 0 10px 30px -12px rgba(65, 7, 17, 0.09);
+}
+
+.glass-card-strong {
+  background: rgba(255, 253, 253, 0.84);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(65, 7, 17, 0.13);
+  box-shadow: 0 16px 40px -16px rgba(65, 7, 17, 0.14);
+}
+
+.glass-oxblood {
+  background: linear-gradient(135deg, rgba(65, 7, 17, 0.94) 0%, rgba(92, 16, 29, 0.9) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 18px 42px -18px rgba(65, 7, 17, 0.45);
+}
+
+.hairline-divider {
+  border-color: rgba(65, 7, 17, 0.1);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
